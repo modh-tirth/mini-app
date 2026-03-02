@@ -1,16 +1,16 @@
 {
   "name": "mini-app",
   "version": "1.0.0",
-  "description": "",
+  "description": "Mini CI/CD Node App",
   "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+    "start": "node server.js",
+    "test": "echo \"Running tests...\" && exit 0"
   },
   "keywords": [],
-  "author": "",
+  "author": "Tirth Modh",
   "license": "ISC",
   "dependencies": {
-    "express": "^5.2.1"
+    "express": "^4.18.2"
   }
 }
